@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: process.env.GITHUB_ACTIONS ? '/horizon-tracking/' : '/',
+    base: process.env.GITHUB_ACTIONS ? '/horizon-tracking-site/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
