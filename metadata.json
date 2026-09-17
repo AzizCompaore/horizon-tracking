@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Tracking - Gestion de Flotte & Vidéosurveillance CI",
+  "description": "Plateforme leader de géolocalisation GPS en temps réel, gestion de flotte intelligente, télématique et vidéosurveillance professionnelle à Abidjan, Côte d'Ivoire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
